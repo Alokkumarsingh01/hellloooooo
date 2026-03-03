@@ -1,0 +1,94 @@
+.hero {
+  min-height: 90vh;
+  display: flex;
+  align-items: center;
+  padding: 0 80px;
+  background-color: #071226;
+  color: white;
+}
+
+.hero-content {
+  max-width: 700px;
+}
+
+.hero-greet {
+  font-size: 22px;
+  color: #38bdf8;
+  margin-bottom: 10px;
+}
+
+.hero-name {
+  font-size: 60px;
+  margin: 0;
+  font-weight: bold;
+}
+
+.hero-role {
+  font-size: 28px;
+  margin: 15px 0;
+  color: #cbd5e1;
+}
+
+.hero-desc {
+  font-size: 18px;
+  line-height: 1.6;
+  color: #94a3b8;
+  margin-bottom: 30px;
+}
+
+.hero-buttons {
+  display: flex;
+  gap: 20px;
+}
+
+/* Buttons */
+.btn-primary {
+  padding: 12px 28px;
+  background-color: #38bdf8;
+  border: none;
+  border-radius: 8px;
+  font-size: 16px;
+  cursor: pointer;
+  transition: 0.3s ease;
+}
+
+.btn-primary:hover {
+  background-color: #0ea5e9;
+  transform: translateY(-3px);
+}
+
+.btn-secondary {
+  padding: 12px 28px;
+  background: transparent;
+  border: 2px solid #38bdf8;
+  color: white;
+  border-radius: 8px;
+  font-size: 16px;
+  cursor: pointer;
+  transition: 0.3s ease;
+}
+
+.btn-secondary:hover {
+  background-color: #38bdf8;
+  transform: translateY(-3px);
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  .hero {
+    padding: 0 30px;
+    text-align: center;
+  }
+
+  .hero-content {
+    margin: auto;
+  }
+
+  .hero-buttons {
+    justify-content: center;
+  }
+
+  .hero-name {
+    font-size: 42px;
+  }
+}
